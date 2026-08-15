@@ -1,4 +1,3 @@
-import Button from '../ui/Button';
 import { ArrowUpRight } from 'lucide-react'; // استيراد الأيقونة من lucide-react
 
 export default function Hero() {

@@ -1,13 +1,18 @@
-import SectionHeading from '../layout/SectionHeading';
-import Badge from '../ui/Badge';
-import Button from '../ui/Button';
-import { projects } from '../../data/projects';
-import { useScrollAnimation } from '../../hooks/useScrollAnimation';
+import SectionHeading from "../layout/SectionHeading";
+import Badge from "../ui/Badge";
+import Button from "../ui/Button";
+import { projects } from "../../data/projects";
+import { useScrollAnimation } from "../../hooks/useScrollAnimation";
 
 export default function Projects() {
   const projectsRef = useScrollAnimation();
+
   return (
-    <section id="projects" ref={projectsRef} className="section-padding bg-[#0a0a0a]">
+    <section
+      id="projects"
+      ref={projectsRef}
+      className="section-padding bg-[#0a0a0a]"
+    >
       <div className="section-container scroll-animate opacity-0">
         <SectionHeading
           label="Projects"
@@ -15,13 +20,13 @@ export default function Projects() {
           description="A selection of projects that showcase my approach to building modern, user-focused web experiences."
         />
 
-        <div className="grid gap-8 lg:grid-cols-2">
+        <div className="mx-auto grid max-w-5xl gap-6 lg:grid-cols-2">
           {projects.map((project) => (
             <article
               key={project.id}
               className="group overflow-hidden rounded-xl border border-surface-border bg-white shadow-card transition-shadow duration-300 hover:shadow-card-hover"
             >
-              <div className="relative aspect-[16/10] overflow-hidden bg-surface-muted">
+              <div className="relative aspect-[16/9] overflow-hidden bg-surface-muted">
                 <img
                   src={project.image}
                   alt={`${project.name} preview`}
@@ -30,8 +35,9 @@ export default function Projects() {
                 />
               </div>
 
-              <div className="p-6 md:p-8">
+              <div className="p-5 md:p-6">
                 <h3 className="text-xl font-bold text-ink">{project.name}</h3>
+
                 <p className="mt-2 text-sm leading-relaxed text-ink-muted">
                   {project.description}
                 </p>
@@ -44,7 +50,10 @@ export default function Projects() {
 
                 <ul className="mt-5 space-y-2">
                   {project.features.map((feature) => (
-                    <li key={feature} className="flex items-start gap-2 text-sm text-ink-muted">
+                    <li
+                      key={feature}
+                      className="flex items-start gap-2 text-sm text-ink-muted"
+                    >
                       <span className="mt-1.5 h-1 w-1 shrink-0 rounded-full bg-accent" />
                       {feature}
                     </li>
@@ -55,8 +64,14 @@ export default function Projects() {
                   <Button href={project.liveUrl} size="sm">
                     Live Demo
                   </Button>
+
                   {project.sourceUrl && (
-                    <Button href={project.sourceUrl} variant="secondary" size="sm">
+                    <Button
+                      href={project.sourceUrl}
+                      target={"_blank"}
+                      variant="secondary"
+                      size="sm"
+                    >
                       Source Code
                     </Button>
                   )}

@@ -2,7 +2,7 @@ import { type ReactNode } from 'react';
 import SectionHeading from '../layout/SectionHeading';
 import Card from '../ui/Card';
 import { services } from '../../data/services';
-import { useRef } from 'react';
+// import { useRef } from 'react';
 import { useScrollAnimation } from '../../hooks/useScrollAnimation';
 
 
