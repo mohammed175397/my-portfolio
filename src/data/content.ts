@@ -11,7 +11,7 @@ export const navLinks = [
   { label: 'Services', href: '#services' },
   { label: 'Projects', href: '#projects' },
   { label: 'Process', href: '#process' },
-  { label: 'Pricing', href: '#pricing' },
+  // { label: 'Pricing', href: '#pricing' },
   { label: 'Contact', href: '#contact' },
 ];
 
@@ -90,4 +90,5 @@ export const technologies = [
   'Tailwind CSS',
   'Git',
   'REST APIs',
+  'Zustand'
 ];

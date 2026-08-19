@@ -61,7 +61,7 @@ export default function Projects() {
                 </ul>
 
                 <div className="mt-6 flex flex-wrap gap-3">
-                  <Button href={project.liveUrl} size="sm">
+                  <Button href={project.liveUrl} target={"_blank"} size="sm">
                     Live Demo
                   </Button>
 
