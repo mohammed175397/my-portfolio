@@ -45,20 +45,20 @@ export const projects: Project[] = [
     accentColor: "#7c3aed",
   },
   {
-    id: "landing-page",
-    name: "Landing-Page",
+    id: "flow",
+    name: "Flow",
     description:
-      "A modern and responsive landing page for an installment payment service, designed to clearly communicate the service benefits and guide users toward taking action.",
-    image: "/t.jpg",
-    technologies: ["Html", "Css", "Js"],
+      "A modern task and time management web app designed to help users organize their daily tasks, plan their time, set priorities, track progress, and stay focused. It includes a productivity dashboard, task management, calendar, daily planner, Pomodoro timer, and productivity analytics, all wrapped in a clean, responsive, and user-friendly interface.",
+    image: "/flow.jpg",
+    technologies: ["React", "Tailwind CSS", "custom hooks"],
     features: [
       "Drag-and-drop kanban boards",
       "Task filtering and search",
       "Persistent local storage",
       "Keyboard shortcuts",
     ],
-    liveUrl: "https://landing-page-red-alpha-18.vercel.app/",
-    sourceUrl: "https://github.com/mohammed175397/landing-page",
+    liveUrl: "https://flow-coral.vercel.app/",
+    sourceUrl: "https://github.com/mohammed175397/flow",
     accentColor: "#059669",
   },
   {
