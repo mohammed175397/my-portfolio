@@ -17,12 +17,10 @@ export const projects: Project[] = [
     description:
       "A responsive movie discovery platform built with React that allows users to browse popular, top-rated, upcoming, and now-playing movies using the TMDB API.",
     image: "/movies.jpg",
-    technologies: ["React", "TypeScript", "Tailwind CSS", "API"],
+    technologies: ["Next", "TypeScript", "Tailwind CSS", "API"],
     features: [
-      "Real-time sales analytics",
-      "Product inventory management",
-      "Responsive data tables",
-      "Dark & light mode support",
+      " ",
+
     ],
     liveUrl: "#",
     sourceUrl: "https://github.com/mohammed175397/movies-project",
@@ -52,11 +50,11 @@ export const projects: Project[] = [
     image: "/flow.jpg",
     technologies: ["React", "Tailwind CSS", "custom hooks"],
     features: [
-      "Drag-and-drop kanban boards",
-      "Task filtering and search",
-      "Persistent local storage",
-      "Keyboard shortcuts",
-    ],
+      "Dashboard — Overview of daily tasks, progress, and productivity",
+      "Task Management — Create, edit, delete, prioritize, and organize tasks.",
+      "Calendar — Schedule and manage tasks by date and time."
+    ]
+    ,
     liveUrl: "https://flow-coral.vercel.app/",
     sourceUrl: "https://github.com/mohammed175397/flow",
     accentColor: "#059669",
@@ -69,10 +67,10 @@ export const projects: Project[] = [
     image: "/e.jpg",
     technologies: ["React", "Tailwind CSS", "API", "Axios"],
     features: [
-      "Interactive menu with categories",
-      "Online reservation form",
-      "Google Maps integration",
-      "Optimized image gallery",
+      " ",
+      // "Online reservation form",
+      // "Google Maps integration",
+      // "Optimized image gallery",
     ],
     liveUrl: "#",
     sourceUrl: "https://github.com/mohammed175397/E-commerce-project",
