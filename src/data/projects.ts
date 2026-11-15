@@ -18,14 +18,25 @@ export const projects: Project[] = [
       "A responsive movie discovery platform built with React that allows users to browse popular, top-rated, upcoming, and now-playing movies using the TMDB API.",
     image: "/movies.jpg",
     technologies: ["Next", "TypeScript", "Tailwind CSS", "API"],
-    features: [
-      " ",
-
-    ],
-    liveUrl: "#",
+    features: [" "],
+    liveUrl: "https://movies-project-u4t2.vercel.app/",
     sourceUrl: "https://github.com/mohammed175397/movies-project",
     accentColor: "#2563eb",
   },
+
+  {
+    id: "landing-page",
+    name: "landing page",
+    description:
+      "responsive landing page built with React and Tailwind CSS, featuring a clean and modern design, smooth scrolling, and interactive elements.",
+    image: "/t.jpg",
+    technologies: ["React", "TypeScript", "Tailwind CSS", "API"],
+    features: [" "],
+    liveUrl: "https://landing-page-red-alpha-18.vercel.app/",
+    sourceUrl: "https://github.com/mohammed175397/movies-project",
+    accentColor: "#2563eb",
+  },
+
   {
     id: "travel-agency",
     name: "Travel-Agency",
@@ -41,23 +52,6 @@ export const projects: Project[] = [
     liveUrl: "https://e-commerce-website-for-travel-agenc.vercel.app/",
     sourceUrl: "https://github.com/mohammed175397/website-for-travel-agency",
     accentColor: "#7c3aed",
-  },
-  {
-    id: "flow",
-    name: "Flow",
-    description:
-      "A modern task and time management web app designed to help users organize their daily tasks, plan their time, set priorities, track progress, and stay focused. It includes a productivity dashboard, task management, calendar, daily planner, Pomodoro timer, and productivity analytics, all wrapped in a clean, responsive, and user-friendly interface.",
-    image: "/flow.jpg",
-    technologies: ["React", "Tailwind CSS", "custom hooks"],
-    features: [
-      "Dashboard — Overview of daily tasks, progress, and productivity",
-      "Task Management — Create, edit, delete, prioritize, and organize tasks.",
-      "Calendar — Schedule and manage tasks by date and time."
-    ]
-    ,
-    liveUrl: "https://flow-coral.vercel.app/",
-    sourceUrl: "https://github.com/mohammed175397/flow",
-    accentColor: "#059669",
   },
   {
     id: "E-commerce-website",
